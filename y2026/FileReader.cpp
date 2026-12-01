@@ -9,7 +9,7 @@ std::vector<std::string> FileReader::getContent() const {
     return content;
 }
 
-void FileReader::printContent() {
+void FileReader::printContent() const {
     for (const std::string line : content) {
         std::cout << line << std::endl;
     }

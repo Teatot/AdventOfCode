@@ -8,7 +8,7 @@ class FileReader {
 public:
     FileReader(const std::string fileName);
     int extractContent();
-    void printContent();
+    void printContent() const;
 
     std::vector<std::string> getContent() const;
 
