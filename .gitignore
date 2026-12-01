@@ -1,1 +1,6 @@
-
+inputs/
+Makefile
+.vscode/
+CMakeFiles/
+*.e
+*.cmake
