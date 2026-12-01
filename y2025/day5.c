@@ -60,7 +60,7 @@ int main( int argc, char** argv ) {
         /* Fetching the Ranges */
         if ( !status_val ) {
             
-            int status_merge = merge( input.range, &input.range_size, token ); 
+            merge( input.range, &input.range_size, token ); 
         }
         /* Fetching the Values */
         else {
