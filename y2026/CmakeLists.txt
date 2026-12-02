@@ -4,3 +4,4 @@ project(AdventOfCode LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 
 add_executable(day01.e day01.cpp FileReader.cpp)
+add_executable(day02.e day02.cpp FileReader.cpp)
