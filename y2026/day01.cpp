@@ -6,8 +6,11 @@ void part1(const std::vector<int> frequencyMap);
 void part2(const std::vector<int> frequencyMap);
 
 int main(int argc, char* argv[]) {
-    
-    FileReader reader = FileReader("inputs/day01.txt");
+    if (argc < 2) {
+        std::cerr << "Error: please provide an input filename" << std::endl;
+        return 1;
+    }
+    FileReader reader = FileReader(argv[1]);
     reader.extractContent();
 
     const std::vector<int> frequencyMap = getFrequencyMap(reader);

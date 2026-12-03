@@ -17,7 +17,10 @@ int computeRotatedSquares(const std::vector<std::vector<char>>& grid, const std:
 bool isRotatedSquare(const std::vector<std::vector<char>>& grid, const std::pair<int, int> curPosition, const std::pair<int, int> nextPosition);
 
 int main(int argc, char** argv) {
-
+    if (argc < 2) {
+        std::cerr << "Error: please provide an input filename" << std::endl;
+        return 1;
+    }
     FileReader reader = FileReader(argv[1]);
     reader.extractContent();
     std::vector<std::vector<char>> grid = convertGrid(reader);

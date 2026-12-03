@@ -19,8 +19,11 @@ const std::unordered_map<char, int> CODES = {
 const int CODES_SIZE = CODES.size();
 
 int main(int argc, char* argv[]) {
-
-    FileReader reader = FileReader("inputs/day02.txt");
+    if (argc < 2) {
+        std::cerr << "Error: please provide an input filename" << std::endl;
+        return 1;
+    }
+    FileReader reader = FileReader(argv[1]);
     reader.extractContent();
 
     const std::string program = reader.getContent()[0];
