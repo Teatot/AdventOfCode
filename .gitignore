@@ -1,4 +1,5 @@
-inputs/
+input.txt
+sample.txt
 Makefile
 .vscode/
 CMakeFiles/
