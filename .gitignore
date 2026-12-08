@@ -6,3 +6,4 @@ CMakeFiles/
 *.e
 *.cmake
 y2026/CMakeCache.txt
+*.json
